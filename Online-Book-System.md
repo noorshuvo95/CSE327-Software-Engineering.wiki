@@ -45,13 +45,11 @@ Revision History
 Revision History
 
 Revision	Date	Author(s)	Description
-1.0		Aniket Banik 1612719042
-	Introduction
+1.0		Aniket Banik 1612719042 Introduction
 2.0		Shahariar Al Hossain 1612391042
- Shirajun Nur Shuvo 1610802042
-	Explaining Different Sorting
+                Shirajun Nur Shuvo 1610802042 Explaining Different Sorting
 3.0		Rudra Newaz 1722161642	Requirement, Reference
-4.0			Final Version
+4.0			                Final Version
 
 
 
@@ -63,9 +61,9 @@ Revision	Date	Author(s)	Description
 
 
 
-1.	Introduction:   Online book system refers to a service wherein users rent books via the internet. In online engineering book system, students can easily download their various engineering books which helps them a lot.
+1.   # Introduction:   Online book system refers to a service wherein users rent books via the internet. In online engineering book system, students can easily download their various engineering books which helps them a lot.
 1.1 Purpose :   Our main purpose is to distribute soft copy of engineering books as pdf to the students. Users browse books online and have their choices downloaded, rather than physically visiting a library to borrow a book. This system will be so much time consuming. As it is totally free, student who are not able to purchase the book can get the pdf of that book easily and free. In addition to convenience, the service also offers an ease-of-use benefit to the students of all department specially engineering students. Students can also read online in this website. Students need to enter in this website with proper log in. All students can get knowledge for this website and pass their semester exams with good grades. Many rare engineering books will be uploaded here as students can find those books when they need it and download it. These are the main purposes of our project.
-1.2 Intended audience:  This online engineering book system is for different types of readers. This document is intended for both users and customers to ensure them that this document is well meeting the need of the users. We are developing our project online engineering book system for all kinds of university. We are making this project as a team. In this team, there are-
+1.2 ## Intended audience:  This online engineering book system is for different types of readers. This document is intended for both users and customers to ensure them that this document is well meeting the need of the users. We are developing our project online engineering book system for all kinds of university. We are making this project as a team. In this team, there are-
 a) Project manager
 b) Developer
 c) Coder
@@ -81,7 +79,7 @@ the Online Library System is up and running all day.
 
 
 
-Overall Description:-
+### Overall Description:-
 Product perspective:-
 
 This application is for the students who wants to read books of pdf version in online without any difficulties. By that application aimed towards the students who wants to reads books in online without buying desirable hard copy of books. In that application, there will be a sub-side where we will arrange book according to category so that user can find their intended books easily. So the users will know the platform where every books are available.
